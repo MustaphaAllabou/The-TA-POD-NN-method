@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ta-podnn: transport-aware reduced-order models of shallow-water wetting fronts"
+authors:
+  - family-names: Allabou
+    given-names: Mustapha
+    orcid: "https://orcid.org/0000-0002-3303-3613"
+    affiliation: "Institut de Mathématiques de Toulouse, INSA Toulouse"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/<user>/ta-podnn"
+# doi: 10.5281/zenodo.xxxxxxx       (added after the first release)
