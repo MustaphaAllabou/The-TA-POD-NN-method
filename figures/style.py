@@ -1,5 +1,5 @@
 """
-Common style of all the figures of the paper (Elsevier, Advances in Water Resources).
+Common style of all the figures of the paper (Elsevier, Environmental Modelling & Software).
 
     * widths of the journal: one column 90 mm, 1.5 column 140 mm, two columns 190 mm;
       the figures are drawn at their final size, so 8 pt here = 8 pt in the paper;

@@ -22,6 +22,7 @@ TA-POD-NN: the workflow of the paper.
             registration figure of Section 4: physical and registered depth profiles
             diagnose     diagnostics of the mass closure (table tab:closure)
             ensemble     application: ensemble flood forecast (10 000 members, 50 with the solver)
+            graphical    graphical abstract (after 'ensemble' of case B)
             cost         online cost on one core (table tab:cost); run it with
                          OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python main.py <case> cost
             verify       verification of the solver (Appendix A, about 10 minutes)
@@ -33,13 +34,14 @@ import sys
 
 from cases import CASES
 from workflow import (check, cost, curves, diagnose, ea, ensemble, figures_results, geometry,
-                      reduce, registration_figure, snapshots, tables, train, verify)
+                      graphical_abstract, reduce, registration_figure, snapshots, tables, train,
+                      verify)
 
 STEPS = {"geometry": geometry.run, "check": check.run, "snapshots": snapshots.run,
          "reduce": reduce.run, "train": train.run, "ea": ea.run, "verify": verify.run, "tables": tables.run,
          "figures": figures_results.run, "curves": curves.run,
          "registration": registration_figure.run, "diagnose": diagnose.run, "cost": cost.run,
-         "ensemble": ensemble.run}
+         "ensemble": ensemble.run, "graphical": graphical_abstract.run}
 
 if __name__ == "__main__":
     if len(sys.argv) < 3 or sys.argv[1] not in CASES or sys.argv[2] not in STEPS:
