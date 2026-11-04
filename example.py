@@ -1,5 +1,5 @@
 """
-TA-POD-NN in one file: the whole method of the paper on a small channel (about 3 minutes).
+TA-POD-NN in one file: the whole method of the paper on a small channel (less than a minute).
 
     python example.py
 
