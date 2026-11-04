@@ -8,5 +8,5 @@ authors:
     affiliation: "Institut de Mathématiques de Toulouse, INSA Toulouse"
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/<user>/ta-podnn"
+repository-code: "https://github.com/MustaphaAllabou/The-TA-POD-NN-method"
 # doi: 10.5281/zenodo.xxxxxxx       (added after the first release)
