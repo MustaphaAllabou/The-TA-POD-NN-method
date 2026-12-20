@@ -10,3 +10,4 @@ tests/test_regression.py
 .DS_Store
 __pycache__/
 CLAUDE.md
+.venv/
