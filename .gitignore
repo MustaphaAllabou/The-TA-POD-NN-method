@@ -6,3 +6,7 @@ results_eig/
 example.png
 *.log
 tests/test_regression.py
+.venv/
+.DS_Store
+__pycache__/
+CLAUDE.md
